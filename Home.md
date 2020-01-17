@@ -1,12 +1,9 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>schema · appacademy/bluebird Wiki</title>
-</head>
-<body>
-    
-</body>
-</html>
+# Database Schema
+
+## `users`
+
+| Name          | Datatype      | Details                     |
+| ------------- |:-------------:| ---------------------------:|
+| `id`          | integer .     | not null, primary key .     |
+| `username`      | string        | not null, indexed, unique . |
+| `email` .       | string .      | not null, indexed, unique . |
