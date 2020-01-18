@@ -52,4 +52,4 @@
 | `updated_at` .            | datetime      | not null                    |
 
 * index on `title, unique: true`
-> Note: The `ord` is the track no.
+> The `ord` is the track no. on the album (i.e. track no. 1 in an album)
