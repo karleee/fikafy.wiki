@@ -26,3 +26,16 @@
 | `updated_at` .            | datetime      | not null                    |
 
 * index on `name, unique: true`
+
+## `albums`
+
+| Name          | Datatype      | Details                                 |
+| ------------- |:-------------:| ---------------------------------------:|
+| `id`                      | integer       | not null, primary key       |
+| `title`                   | string        | not null, indexed, unique   |
+| `yr`                      | integer       | not null                    |
+| `band_id`                 | integer       | not null                    |
+| `created_at` .            | datetime      | not null                    |
+| `updated_at` .            | datetime      | not null                    |
+
+* index on `title, unique: true`
