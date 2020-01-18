@@ -31,47 +31,53 @@
 
 | Name          | Datatype      | Details                                 |
 | ------------- |:-------------:| ---------------------------------------:|
-| `id`                      | integer       | not null, primary key          |
-| `title`                   | string        | not null, indexed, unique      |
-| `yr`                      | integer       | not null                       |
-| `band_id`                 | integer       | not null, index, foreign key   |
-| `created_at` .            | datetime      | not null                       |
-| `updated_at` .            | datetime      | not null                       |
+| `id`                      | integer       | not null, primary key            |
+| `title`                   | string        | not null, indexed, unique        |
+| `yr`                      | integer       | not null                         |
+| `band_id`                 | integer       | not null, indexed, foreign key   |
+| `created_at` .            | datetime      | not null                         |
+| `updated_at` .            | datetime      | not null                         |
 
 * index on `title, unique: true`
+* index on `band_id`
 
 ## `tracks`
 
 | Name          | Datatype      | Details                                 |
 | ------------- |:-------------:| ---------------------------------------:|
-| `id`                      | integer       | not null, primary key       |
-| `title`                   | string        | not null, indexed, unique   |
-| `album_id`                | integer       | not null                    |
-| `ord`                     | integer       | not null                    |
-| `created_at` .            | datetime      | not null                    |
-| `updated_at` .            | datetime      | not null                    |
+| `id`                      | integer       | not null, primary key          |
+| `title`                   | string        | not null, indexed, unique      |
+| `album_id`                | integer       | not null, indexed, foreign key |
+| `ord`                     | integer       | not null                       |
+| `created_at` .            | datetime      | not null                       |
+| `updated_at` .            | datetime      | not null                       |
 
 * index on `title, unique: true`
+* index on `album_id`
 > The `ord` is the track no. on the album (i.e. track no. 1 out of 15 in an album)
 
 ## `playlists`
 
 | Name          | Datatype      | Details                                 |
 | ------------- |:-------------:| ---------------------------------------:|
-| `id`                      | integer       | not null, primary key       |
-| `title`                   | string        | not null, indexed, unique   |
-| `user_id`                 | integer       | not null                    |
-| `created_at` .            | datetime      | not null                    |
-| `updated_at` .            | datetime      | not null                    |
+| `id`                      | integer       | not null, primary key          |
+| `title`                   | string        | not null, indexed, unique      |
+| `user_id`                 | integer       | not null, indexed, foreign key |
+| `created_at` .            | datetime      | not null                       |
+| `updated_at` .            | datetime      | not null                       |
 
 * index on `title, unique: true`
+* index on `user_id`
+> The same user may have playlists with identical titles
 
 ## `likes`
 
 | Name          | Datatype      | Details                                 |
 | ------------- |:-------------:| ---------------------------------------:|
-| `id`                      | integer       | not null, primary key       |
-| `user_id`                 | integer       | not null                    |
-| `track_id`                | integer       | not null                    |
-| `created_at` .            | datetime      | not null                    |
-| `updated_at` .            | datetime      | not null                    |
+| `id`                      | integer       | not null, primary key          |
+| `user_id`                 | integer       | not null, indexed, foreign key |
+| `track_id`                | integer       | not null, indexed, foreign key |
+| `created_at` .            | datetime      | not null                       |
+| `updated_at` .            | datetime      | not null                       |
+
+* index on `[:track_id, :user_id], unique: true`
