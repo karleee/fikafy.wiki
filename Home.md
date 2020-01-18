@@ -52,5 +52,4 @@
 | `updated_at` .            | datetime      | not null                    |
 
 * index on `title, unique: true`
-
-// Note: The `ord` is the track no.
+> Note: The `ord` is the track no.
