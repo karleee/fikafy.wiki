@@ -3,48 +3,59 @@
     users: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
-        authorId: 11,
+        username: 'brown_bear'
       },
       2: {
         id: 2,
-        body: "bluebirds also like blue potatoes",
-        authorId: 25,
-      },
-      3: {
-        id: 3,
-        body: "bluebirds are more like fruit",
-        authorId: 11,
+        username: 'black_bear'
       }
     },
-    users: {
-      11: {
-        id: 11,
-        username: "blue_macaw",
-        authoredChirpIds: [1, 3],        
-      },
-      25: {
-        id: 25,
-        username: "blue_toucan",
-        authoredChirpIds: [2],
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
-      }
-    },
-    chirpLikes: {
+    bands: {
       10: {
-        likerId: 11,
-        chirpId: 1,
+        id: 10,
+        name: 'Lord Huron'      
+      }
+    },
+    albums: {
+      19: {
+        id: 19,
+        title: 'Strange Trails',
+        yr: 2015,
+        band_id: 10
+      }
+    },
+    tracks: {
+      64: {
+        id: 64,
+        title: 'Love like Ghosts',
+        album_id: 19,
+        ord: 1
       },
-      11: {
-        likerId: 25,
-        chirpId: 1,
-      },
-      12: {
-        likerId: 25,
-        chirpId: 3,
-      },
+      65: {
+        id: 65,
+        title: 'Until the Night Turns',
+        album_id: 19,
+        ord: 2
+      }
+    },
+    playlists: {
+      1: {
+        id: 1,
+        title: 'My Playlist',
+        user_id: 1
+      }
     }
   },
+  trackLikes: {
+    1: {
+      user_id: 1,
+      track_id: 2,
+    },
+    2: {
+      user_id: 2,
+      track_id: 1,
+    }
+  }
   errors: {
     login: ["Incorrect username/password combination"],
     chirpForm: ["Chirp body cannot be blank"],
