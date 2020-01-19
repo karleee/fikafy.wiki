@@ -57,8 +57,8 @@
     }
   }
   errors: {
-    login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    login: ["Incorrect username and/or password combination"],
+    playlistForm: ["Playlist title cannot be blank"],
   },
   session: { currentUserId: 1 }
 }
