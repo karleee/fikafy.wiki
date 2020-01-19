@@ -56,6 +56,9 @@
       track_id: 1,
     }
   }
+  ui: {
+    loading: true/false
+  },
   errors: {
     login: ['Incorrect username and/or password combination'],
     playlistForm: ['Playlist title cannot be blank'],
