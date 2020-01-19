@@ -19,3 +19,4 @@ The following routes, defined in App, will render components between `NavBar` an
 | `/playlist/:playlist_id` | `Playlist`      |
 | `/search` | `Search`      |
 | `/artist/:artist_id` | `Artist`      |
+| `/album/:album_id` | `Album`      |
