@@ -16,5 +16,5 @@ The following routes, defined in App, will render components between `NavBar` an
 | `/users/:user_id` | `Profile`      |
 | `/users/:user_id/account` | `Account`      |
 | `/collection/playlists` | `PlaylistsIndex`      |
-| `/playlists/:playlist_id` | `Playlist`      |
+| `/playlist/:playlist_id` | `Playlist`      |
 | `/search` | `Search`      |
