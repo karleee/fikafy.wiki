@@ -15,5 +15,6 @@ The following routes, defined in App, will render components between `NavBar` an
 | `/signup` | `SessionForm`      |
 | `/users/:user_id` | `Profile`      |
 | `/users/:user_id/account` | `Account`      |
+| `/playlists` | `PlaylistsIndex`      |
 | `/playlists/:playlist_id` | `Playlist`      |
 | `/search` | `Search`      |
