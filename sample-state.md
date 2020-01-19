@@ -1,6 +1,6 @@
 ```{
   entities: {
-    chirps: {
+    users: {
       1: {
         id: 1,
         body: "bluebirds like blueberries",
@@ -44,9 +44,6 @@
         chirpId: 3,
       },
     }
-  },
-  ui: {
-    loading: true/false
   },
   errors: {
     login: ["Incorrect username/password combination"],
