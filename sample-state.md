@@ -41,7 +41,7 @@
     playlists: {
       1: {
         id: 1,
-        title: 'My Playlist',
+        title: 'Study Music',
         user_id: 1
       }
     }
