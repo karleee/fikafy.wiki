@@ -13,7 +13,7 @@ The following routes, defined in App, will render components between `NavBar` an
 | `/`      | `Splash` |
 | `/login`      | `SessionForm`      |
 | `/signup` | `SessionForm`      |
-| `/users/:user_id` | `Profile`      |
+| `/dashboard` | `Profile`      |
 | `/settings/account` | `Account`      |
 | `/collection/playlists` | `PlaylistsIndex`      |
 | `/playlist/:playlist_id` | `Playlist`      |
