@@ -3,5 +3,5 @@
 * [MVP List](https://github.com/karleee/spotify_clone/wiki/mvp-list)
 * [Schema](https://github.com/karleee/spotify_clone/wiki/schema)
 * [Sample State](https://github.com/karleee/spotify_clone/wiki/sample-state)
-* Frontend routes and components
+* [Frontend Routes and Components](https://github.com/karleee/spotify_clone/wiki/frontend-routes)
 * Backend routes
