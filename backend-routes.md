@@ -1,9 +1,6 @@
 # Backend Routes
 ## HTML
 
-| Routes        | Rendered Component           |
-| ------------- | -------------:|
-| `/`      | `Splash` |
-| `/login`      | `SessionForm`      |
-| `/signup` | `SessionForm`      |
-
+| HTTP Verb          | Route      | Details                                 |
+| ------------- |:-------------:| ---------------------------------------:|
+| `GET`                      | `/`       | `StaticPagesController#root`      |
