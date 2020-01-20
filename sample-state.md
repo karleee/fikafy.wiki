@@ -69,7 +69,6 @@
   errors: {
     login: ['Incorrect username and/or password combination'],
     signup: ['Username cannot be blank', 'Password must be at least 6 characters long'],
-    playlistForm: ['Playlist title cannot be blank'],
   },
   session: { currentUserId: 1 }
 }
