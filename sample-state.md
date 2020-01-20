@@ -67,7 +67,7 @@
     song_playing: true/false
   },
   errors: {
-    login: ['Incorrect username and/or password combination'],
+    login: ['Incorrect username or password combination'],
     signup: [
       'Please enter your email.', 
       'Enter a password to continue.',
