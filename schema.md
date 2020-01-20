@@ -22,6 +22,7 @@
 | ------------- |:-------------:| ---------------------------------------:|
 | `id`                      | integer       | not null, primary key       |
 | `name`                    | string        | not null, indexed, unique   |
+| `img_url`                    | string        | not null   |
 | `created_at` .            | datetime      | not null                    |
 | `updated_at` .            | datetime      | not null                    |
 
@@ -35,6 +36,7 @@
 | `title`                   | string        | not null, indexed, unique        |
 | `yr`                      | integer       | not null                         |
 | `artist_id`                 | integer       | not null, indexed, foreign key   |
+| `img_url`                 | string       | not null   |
 | `created_at` .            | datetime      | not null                         |
 | `updated_at` .            | datetime      | not null                         |
 
