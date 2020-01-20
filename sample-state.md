@@ -75,7 +75,8 @@
       'Please enter your birth month.',
       'Please enter a valid day of the month.',
       'Please enter a valid year.',
-      'Please indicate your gender'
+      'Please indicate your gender',
+      'Please confirm you're not a robot.'
     ],
   },
   session: { currentUserId: 1 }
