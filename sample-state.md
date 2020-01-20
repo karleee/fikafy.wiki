@@ -68,7 +68,15 @@
   },
   errors: {
     login: ['Incorrect username and/or password combination'],
-    signup: ['Username cannot be blank', 'Password must be at least 6 characters long'],
+    signup: [
+      'Please enter your email.', 
+      'Enter a password to continue.',
+      'What should we call you?',
+      'Please enter your birth month.',
+      'Please enter a valid day of the month.',
+      'Please enter a valid year.',
+      'Please indicate your gender'
+    ],
   },
   session: { currentUserId: 1 }
 }
