@@ -48,12 +48,14 @@
 | `id`                      | integer       | not null, primary key          |
 | `title`                   | string        | not null, indexed, unique      |
 | `album_id`                | integer       | not null, indexed, foreign key |
+| `artist_id`                | integer       | not null, indexed, foreign key |
 | `ord`                     | integer       | not null                       |
 | `created_at` .            | datetime      | not null                       |
 | `updated_at` .            | datetime      | not null                       |
 
 * index on `title, unique: true`
 * index on `album_id`
+* index on `artist_id`
 > The `ord` is the track no. on the album (i.e. track no. 1 out of 15 in an album)
 
 ## `playlists`
