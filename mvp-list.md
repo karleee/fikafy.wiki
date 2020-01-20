@@ -10,15 +10,16 @@ Spotify – A digital music service that allows users to publicly (or privately)
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (creating playlists and liking songs)
 
-## 3. Playlists
+## 3. Playlists and Likes
 ` 2 days`
 * Logged in users can create playlists
 * Users can view a list of their playlists
 * Logged in users can edit existing playlists
+* Logged in users can 'like' tracks and albums
 
-## 4. Likes
+## 4. Continuous Play
 `2 days`
-* Logged in users can 'like' tracks
+* Logged in users can simultaneously browse the site with audio playing
 
 ## 5. Home and Profile
 `2 days`
