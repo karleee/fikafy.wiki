@@ -12,10 +12,9 @@ Spotify – A digital music service that allows users to publicly (or privately)
 
 ## 3. Playlists and Likes
 ` 2 days`
-* Logged in users can create playlists
-* Users can view a list of their playlists
+* Logged in users can view and create personal playlists
 * Logged in users can edit existing playlists
-* Logged in users can 'like' tracks and albums
+* Logged in users can 'like' tracks and albums (saves albums or tracks into the user's library)
 
 ## 4. Continuous Play
 `2 days`
