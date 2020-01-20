@@ -3,7 +3,7 @@
 ## `users`
 
 | Name          | Datatype      | Details                                 |
-| ------------- |:-------------:| ---------------------------------------:|
+| :------------- |:-------------| :---------------------------------------|
 | `id`                      | integer       | not null, primary key       |
 | `username`                | string        | not null, indexed, unique   |
 | `email`                   | string        | not null, indexed, unique   |
@@ -19,7 +19,7 @@
 ## `artists`
 
 | Name          | Datatype      | Details                                 |
-| ------------- |:-------------:| ---------------------------------------:|
+| :------------- |:-------------| :---------------------------------------|
 | `id`                      | integer       | not null, primary key       |
 | `name`                    | string        | not null, indexed, unique   |
 | `img_url`                    | string        | not null   |
@@ -31,7 +31,7 @@
 ## `albums`
 
 | Name          | Datatype      | Details                                 |
-| ------------- |:-------------:| ---------------------------------------:|
+| :------------- |:-------------| :---------------------------------------|
 | `id`                      | integer       | not null, primary key            |
 | `title`                   | string        | not null, indexed, unique        |
 | `yr`                      | integer       | not null                         |
@@ -46,7 +46,7 @@
 ## `tracks`
 
 | Name          | Datatype      | Details                                 |
-| ------------- |:-------------:| ---------------------------------------:|
+| :------------- |:-------------| :---------------------------------------|
 | `id`                      | integer       | not null, primary key          |
 | `title`                   | string        | not null, indexed, unique      |
 | `album_id`                | integer       | not null, indexed, foreign key |
@@ -66,7 +66,7 @@
 ## `playlists`
 
 | Name          | Datatype      | Details                                 |
-| ------------- |:-------------:| ---------------------------------------:|
+| :------------- |:-------------| :---------------------------------------|
 | `id`                      | integer       | not null, primary key          |
 | `title`                   | string        | not null, indexed, unique      |
 | `user_id`                 | integer       | not null, indexed, foreign key |
@@ -80,7 +80,7 @@
 ## `playlistTracks`
 
 | Name          | Datatype      | Details                                 |
-| ------------- |:-------------:| ---------------------------------------:|
+| :------------- |:-------------| :---------------------------------------|
 | `id`                      | integer       | not null, primary key          |
 | `playlist_id`                 | integer       | not null, indexed, foreign key |
 | `track_id`                | integer       | not null, indexed, foreign key |
@@ -92,7 +92,7 @@
 ## `likedArtists`
 
 | Name          | Datatype      | Details                                 |
-| ------------- |:-------------:| ---------------------------------------:|
+| :------------- |:-------------| :---------------------------------------|
 | `id`                      | integer       | not null, primary key          |
 | `user_id`                 | integer       | not null, indexed, foreign key |
 | `artist_id`                | integer       | not null, indexed, foreign key |
@@ -104,7 +104,7 @@
 ## `likedAlbums`
 
 | Name          | Datatype      | Details                                 |
-| ------------- |:-------------:| ---------------------------------------:|
+| :------------- |:-------------| :---------------------------------------|
 | `id`                      | integer       | not null, primary key          |
 | `user_id`                 | integer       | not null, indexed, foreign key |
 | `album_id`                | integer       | not null, indexed, foreign key |
