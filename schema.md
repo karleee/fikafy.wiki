@@ -77,14 +77,27 @@
 * index on `user_id`
 > The same user may have playlists with identical titles
 
-## `likes`
+## `playlistTracks`
+
+| Name          | Datatype      | Details                                 |
+| ------------- |:-------------:| ---------------------------------------:|
+| `id`                      | integer       | not null, primary key          |
+| `playlist_id`                 | integer       | not null, indexed, foreign key |
+| `track_id`                | integer       | not null, indexed, foreign key |
+| `created_at` .            | datetime      | not null                       |
+| `updated_at` .            | datetime      | not null                       |
+
+* index on `[:track_id, :playlist_id], unique: true`
+
+## `likedArtists`
 
 | Name          | Datatype      | Details                                 |
 | ------------- |:-------------:| ---------------------------------------:|
 | `id`                      | integer       | not null, primary key          |
 | `user_id`                 | integer       | not null, indexed, foreign key |
-| `track_id`                | integer       | not null, indexed, foreign key |
+| `artist_id`                | integer       | not null, indexed, foreign key |
 | `created_at` .            | datetime      | not null                       |
 | `updated_at` .            | datetime      | not null                       |
 
-* index on `[:track_id, :user_id], unique: true`
+* index on `user_id`
+* index on `artist_id`
