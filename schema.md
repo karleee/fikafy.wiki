@@ -59,6 +59,8 @@
 * index on `album_id`
 * index on `artist_id`
 > The `ord` is the track no. on the album (i.e. track no. 1 out of 15 in an album)
+
+
 > The track thumbnail image is based on the corresponding album's thumbnail image
 
 ## `playlists`
