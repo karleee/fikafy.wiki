@@ -112,3 +112,15 @@
 | `updated_at` .            | datetime      | not null                       |
 
 * index on `[:user_id, :album_id], unique: true`
+
+## `playlistFollows`
+
+| Name          | Datatype      | Details                                 |
+| :------------- |:-------------| :---------------------------------------|
+| `id`                      | integer       | not null, primary key          |
+| `playlist_id`                 | integer       | not null, indexed, foreign key |
+| `user_id`                | integer       | not null, indexed, foreign key |
+| `created_at` .            | datetime      | not null                       |
+| `updated_at` .            | datetime      | not null                       |
+
+* index on `[:user_id, :playlist_id], unique: true`
