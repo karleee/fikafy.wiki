@@ -22,7 +22,7 @@
 | HTTP Verb          | Route      | Details                                 |
 | :------------- |:-------------| :---------------------------------------|
 | `GET`                      | `/api/tracks`       | returns all tracks     |
-| `GET`                      | `/api/tracks/:id`       | returns a song     |
+| `GET`                      | `/api/tracks/:id`       | returns a track     |
 
 ### `playlists`
 | HTTP Verb          | Route      | Details                                 |
