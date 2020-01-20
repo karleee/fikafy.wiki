@@ -8,13 +8,17 @@ Spotify – A digital music service that allows users to publicly (or privately)
 `1 day`
 * Users can sign up, sign in, and log out
 * Users can use a demo login to try the site
-* Users can't use certain features without logging in (creating playlists and liking songs)
+* Users can't use certain features without logging in 
+> Locked features include creating playlists and liking tracks, albums, and playlists
 
 ## 3. Playlists and Likes
 ` 2 days`
 * Logged in users can view and create personal playlists
 * Logged in users can edit existing playlists
-* Logged in users can 'like' tracks, albums, and playlists (saves tracks into the user's library)
+* Logged in users can 'like' tracks, albums, and playlists
+> 'Liked' tracks and albums are saved into their respective tabs in the user's library
+
+> 'Liked' playlists are added into the user's list of playlists and saved into its respective tab in the user's library
 
 ## 4. Continuous Play
 `2 days`
@@ -22,8 +26,11 @@ Spotify – A digital music service that allows users to publicly (or privately)
 
 ## 5. Home and Profile
 `2 days`
-* Users have a private dashboard of their playlists (with mockup content for other sections)
-* Users have list of account options (with links redirecting to official the Spotify website)
+* Users have a private dashboard of their playlists
+* Users have list of account options
+> Use mockup content for extra tabs that are loaded with content
+
+> Account option buttons will redirect users to the corresponding official Spotify pages
 
 ## 6. Search
 `2 days`
