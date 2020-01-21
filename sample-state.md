@@ -62,6 +62,12 @@
       album_id: 19,
     }
   },
+  likedPlaylists: {
+    1: {
+      user_id: 2,
+      playlist_id: 1,
+    }
+  },
   ui: {
     loading: true/false,
     song_playing: true/false
