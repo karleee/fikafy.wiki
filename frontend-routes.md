@@ -30,3 +30,4 @@ The following routes, defined in App, will render components between `NavBar` an
 | `/search/results` | `SearchResultsIndex`      |
 | `/artist/:artist_id` | `Artist`      |
 | `/album/:album_id` | `Album`      |
+| `/user/:user_id` | `User`      |
