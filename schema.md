@@ -125,7 +125,7 @@
 
 * index on `[:user_id, :playlist_id], unique: true`
 
-## `followedFriends`
+## `followers`
 
 | Name          | Datatype      | Details                                 |
 | :------------- |:-------------| :---------------------------------------|
