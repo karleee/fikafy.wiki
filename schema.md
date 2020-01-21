@@ -130,9 +130,12 @@
 | Name          | Datatype      | Details                                 |
 | :------------- |:-------------| :---------------------------------------|
 | `id`                      | integer       | not null, primary key          |
-| `followee_id`                 | integer       | not null, indexed, foreign key |
-| `follower_id`                | integer       | not null, indexed, foreign key |
+| `follower_id`                 | integer       | not null, indexed, foreign key |
+| `followee_id`                | integer       | not null, indexed, foreign key |
 | `created_at` .            | datetime      | not null                       |
 | `updated_at` .            | datetime      | not null                       |
 
 * index on `[:follower_id, :followee_id], unique: true`
+> The `follower` is the user who initiated the follow request
+
+> The `folowee` is the user who is being followed by another user
