@@ -124,3 +124,15 @@
 | `updated_at` .            | datetime      | not null                       |
 
 * index on `[:user_id, :playlist_id], unique: true`
+
+## `followedFriends`
+
+| Name          | Datatype      | Details                                 |
+| :------------- |:-------------| :---------------------------------------|
+| `id`                      | integer       | not null, primary key          |
+| `followee_id`                 | integer       | not null, indexed, foreign key |
+| `follower_id`                | integer       | not null, indexed, foreign key |
+| `created_at` .            | datetime      | not null                       |
+| `updated_at` .            | datetime      | not null                       |
+
+* index on `[:follower_id, :followee_id], unique: true`
