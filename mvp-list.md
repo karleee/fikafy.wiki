@@ -16,6 +16,7 @@ Spotify – A digital music service that allows users to publicly (or privately)
 * Logged in users can view and create personal playlists
 * Logged in users can edit existing playlists
 * Logged in users can 'like' tracks, albums, and playlists
+* Logged in users can add other users as friends
 > 'Liked' tracks and albums are saved into their respective tabs in the user's library
 
 > 'Liked' playlists are added into the user's list of playlists and saved into its respective tab in the user's library
