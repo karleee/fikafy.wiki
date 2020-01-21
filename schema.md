@@ -138,4 +138,4 @@
 * index on `[:follower_id, :followee_id], unique: true`
 > The `follower` is the user who initiated the follow request
 
-> The `folowee` is the user who is being followed by another user
+> The `folowee` is the user who is being followed
