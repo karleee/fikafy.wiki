@@ -15,10 +15,10 @@ The following routes, defined in App, will render components between `NavBar` an
 | `/signup` | `SessionForm`      |
 | `/home` | `HomeIndex`      |
 | `/settings/account` | `AccountIndex`      |
-| `/browse/genres` | `GenresIndex`      |
+| `/browse/genres-moods` | `GenresIndex`      |
 | `/browse/podcasts` | `PodcastsIndex`      |
 | `/browse/charts` | `ChartsIndex`      |
-| `/browse/newreleases` | `NewReleasesIndex`      |
+| `/browse/new-releases` | `NewReleasesIndex`      |
 | `/browse/discover` | `DiscoverIndex`      |
 | `/browse/concerts` | `ConcertsIndex`      |
 | `/collection/playlists` | `PlaylistsIndex`      |
