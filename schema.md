@@ -9,8 +9,6 @@
 | `email`                   | string        | not null, indexed, unique   |
 | `nickname`                   | string        | not null   |
 | `birthday`                   | date        | not null   |
-| `gender`                   | string        | not null   |
-| `img_url`                    | string        | not null   |
 | `password_digest`         | string        | not null                    |
 | `session_token`           | string        | not null, indexed, unique   |
 | `created_at` .            | datetime      | not null                    |
@@ -26,7 +24,6 @@
 | :------------- |:-------------| :---------------------------------------|
 | `id`                      | integer       | not null, primary key       |
 | `name`                    | string        | not null, indexed, unique   |
-| `img_url`                    | string        | not null   |
 | `created_at` .            | datetime      | not null                    |
 | `updated_at` .            | datetime      | not null                    |
 
@@ -40,7 +37,6 @@
 | `title`                   | string        | not null        |
 | `yr`                      | integer       | not null                         |
 | `artist_id`                 | integer       | not null, indexed, foreign key   |
-| `img_url`                 | string       | not null   |
 | `created_at` .            | datetime      | not null                         |
 | `updated_at` .            | datetime      | not null                         |
 
@@ -114,17 +110,17 @@
 
 * index on `[:user_id, :album_id], unique: true`
 
-## `likedPlaylists`
+## `likedTracks`
 
 | Name          | Datatype      | Details                                 |
 | :------------- |:-------------| :---------------------------------------|
 | `id`                      | integer       | not null, primary key          |
-| `playlist_id`                 | integer       | not null, indexed, foreign key |
+| `track_id`                 | integer       | not null, indexed, foreign key |
 | `user_id`                | integer       | not null, indexed, foreign key |
 | `created_at` .            | datetime      | not null                       |
 | `updated_at` .            | datetime      | not null                       |
 
-* index on `[:user_id, :playlist_id], unique: true`
+* index on `[:user_id, :track_id], unique: true`
 
 ## `followers`
 
