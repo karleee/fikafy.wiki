@@ -41,7 +41,6 @@
 | `created_at` .            | datetime      | not null                         |
 | `updated_at` .            | datetime      | not null                         |
 
-* index on `title, unique: true`
 * index on `artist_id`
 
 ## `tracks`
