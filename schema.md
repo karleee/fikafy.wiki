@@ -34,7 +34,7 @@
 | Name          | Datatype      | Details                                 |
 | :------------- |:-------------| :---------------------------------------|
 | `id`                      | integer       | not null, primary key            |
-| `title`                   | string        | not null, indexed, unique        |
+| `title`                   | string        | not null        |
 | `yr`                      | integer       | not null                         |
 | `artist_id`                 | integer       | not null, indexed, foreign key   |
 | `img_url`                 | string       | not null   |
@@ -48,7 +48,7 @@
 | Name          | Datatype      | Details                                 |
 | :------------- |:-------------| :---------------------------------------|
 | `id`                      | integer       | not null, primary key          |
-| `title`                   | string        | not null, indexed, unique      |
+| `title`                   | string        | not null     |
 | `album_id`                | integer       | not null, indexed, foreign key |
 | `artist_id`                | integer       | not null, indexed, foreign key |
 | `ord`                     | integer       | not null                       |
