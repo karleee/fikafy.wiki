@@ -67,12 +67,11 @@
 | Name          | Datatype      | Details                                 |
 | :------------- |:-------------| :---------------------------------------|
 | `id`                      | integer       | not null, primary key          |
-| `title`                   | string        | not null, indexed, unique      |
+| `title`                   | string        | not null      |
 | `user_id`                 | integer       | not null, indexed, foreign key |
 | `created_at` .            | datetime      | not null                       |
 | `updated_at` .            | datetime      | not null                       |
 
-* index on `title, unique: true`
 * index on `user_id`
 > The same user may have playlists with identical titles
 
