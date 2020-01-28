@@ -10,7 +10,6 @@
 | `nickname`                   | string        | not null   |
 | `gender`                   | string        | not null   |
 | `birthday`                   | date        | not null   |
-| `registered`                   | boolean        | not null, default: false   |
 | `password_digest`         | string        | not null                    |
 | `session_token`           | string        | not null, indexed, unique   |
 | `created_at` .            | datetime      | not null                    |
